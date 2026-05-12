@@ -1,0 +1,8 @@
+{
+  "name": "Luminosity Dither Engine",
+  "description": "High-performance video/image dithering filter using instanced rendering and 7-tier SVG brightness mapping.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
